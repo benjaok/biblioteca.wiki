@@ -18,13 +18,4 @@ CASOS DE USO:
 
 
 2. MATRIZ DE TRAZABILIDAD
-| *ID Requisito* | *Descripción del Requisito*                    | *Funcionalidad del Sistema*        | *Caso de Uso*                               |
-|------------------|--------------------------------------------------|--------------------------------------|-----------------------------------------------|
-| RF001            | El sistema debe permitir registrar nuevos libros | Registro de libros                   | Registrar nuevo libro                         |
-| RF002            | El sistema debe permitir buscar libros           | Búsqueda de libros                   | Buscar libro                                  |
-| RF003            | El sistema debe permitir el préstamo de libros   | Préstamo de libros                   | Realizar préstamo                             |
-| RF004            | El sistema debe gestionar devoluciones de libros | Gestión de devoluciones              | Registrar devolución                          |
-| RF005            | El sistema debe permitir registrar nuevos usuarios | Registro de usuarios                 | Registrar nuevo usuario                       |
-| RF006            | El sistema debe generar reportes de préstamos    | Generación de reportes               | Generar reporte de préstamos                  |
-| RF007            | El sistema debe permitir reservas de libros      | Reserva de libros                    | Reservar libro                                |
-| RF008            | El sistema debe notificar al usuario sobre devoluciones pendientes |               | Enviar notificación de devolución pendiente   |
+![image](https://github.com/user-attachments/assets/8feb0b33-cd62-4b63-b27b-46a2d055f3b0)
